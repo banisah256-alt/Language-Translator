@@ -1,0 +1,1811 @@
+{
+  "version": 3,
+  "history": [
+    {
+      "time": "2026-11-19T12:31:05",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "hello",
+      "output": "नमस्ते",
+      "method": "offline-words"
+    },
+    {
+      "time": "2026-11-19T12:31:14",
+      "mode": "translate",
+      "source": "English",
+      "target": "Bhojpuri",
+      "input": "hello",
+      "output": "नमस्ते, कइसे बाटsendMessage",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:32:35",
+      "mode": "translate",
+      "source": "English",
+      "target": "Bhojpuri",
+      "input": "hello",
+      "output": "प्रणाम",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T12:33:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "tarkari",
+      "output": "तरकारी",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:33:09",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Hindi",
+      "input": "tarkari",
+      "output": "tarkari",
+      "method": "offline-same"
+    },
+    {
+      "time": "2026-11-19T12:33:32",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "English",
+      "input": "तरकारी",
+      "output": "Vegetables",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:33:38",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bhojpuri",
+      "input": "तरकारी",
+      "output": "तरकारी / सब्‍जी",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:33:47",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Maithili",
+      "input": "तरकारी",
+      "output": "तरकारी",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:34:51",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Maithili",
+      "input": "तरकारी",
+      "output": "तरकारी/तीमन",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T12:35:03",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Magahi",
+      "input": "तरकारी",
+      "output": "तरकारी",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T12:35:08",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Angika",
+      "input": "तरकारी",
+      "output": "तरकारी",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T12:35:16",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "तरकारी",
+      "output": "भाज्या",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:36:04",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "तरकारी",
+      "output": "भाजी",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T12:37:18",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "मेरी पड़ोसन ग्वालियर से है उसके बारे में",
+      "output": "माझी शेजारीण ग्वाल्हेरची आहे, तिच्याबद्दल",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:37:36",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "मेरी पड़ोसन ग्वालियर से है उसके बारे में बताओ",
+      "output": "माझी शेजारीण ग्वाल्हेरची आहे, तिच्याबद्दल सांगा.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:37:53",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Gujarati",
+      "input": "मेरी पड़ोसन ग्वालियर से है उसके बारे में बताओ",
+      "output": "મારી પડોસણ ગ્વાલિયરની છે, તેના વિશે જણાવો.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:38:27",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bengali",
+      "input": "मेरी पड़ोसन ग्वालियर से है उसके बारे में बताओ",
+      "output": "আমার প্রতিবেশী গ্বালিয়রের, তার সম্পর্কে বলুন।",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:38:42",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bengali",
+      "input": "इतना गुस्सा क्यों करते हो चुटिया हो क्या",
+      "output": "তুমি এত রেগে গেছ কেন, বোকা?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:39:00",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bengali",
+      "input": "14 कुत्ते के पिल्ले",
+      "output": "14টি কুকুরের বাচ্চা",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:39:12",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bengali",
+      "input": "दीदी बहुत अच्छी",
+      "output": "দিদি খুব ভালো।",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:39:21",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bengali",
+      "input": "दीदी को आ गया",
+      "output": "দিদি এসে গেছেন।",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:39:32",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bengali",
+      "input": "पीरियड्स आया है",
+      "output": "মাসিক হয়েছে",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:39:55",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "तारा तारी",
+      "output": "तारा तारी",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:40:17",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "अच्छा सुनो ना मराठी में यह बताओ पीरियड छाया है और खूब खूब खूब ज्यादा",
+      "output": "चांगले ऐका, मला मराठीत सांगा, पाळी आली आहे आणि खूप, खूप, खूप जास्त आहे.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:40:39",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "खूब चांगला एवं मस्त है",
+      "output": "खूप छान आणि मस्त आहे.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:40:50",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "खूब खूब खूब खूब चांगला",
+      "output": "खूप छान, खूप छान, खूप छान",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:41:05",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "गूगल",
+      "output": "गुगल",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:41:12",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "सत्ता",
+      "output": "सत्ता",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:41:22",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "गूगल मैंस गा",
+      "output": "गुगल मॅप्स गा",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:41:43",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "भाइयों कौन है मयूरी कौन है",
+      "output": "बंधूंनो, ही मयुरी कोण आहे?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:41:56",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "तेरी अम्मा",
+      "output": "तुझी आई",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:42:08",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "मराठी नहीं अब गुजराती",
+      "output": "मराठी नाही आता गुजराती",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:42:20",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "नहीं आता",
+      "output": "येणार नाही",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:42:46",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "सर दर्द हो रहा है",
+      "output": "सर, मला दुखत आहे.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:43:02",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Marathi",
+      "input": "गले का नब पकड़ के दबा देंगे",
+      "output": "घशाचा नब पकडून दाबला जाईल",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:47:23",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "bani",
+      "output": "बानी",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:47:37",
+      "mode": "convert",
+      "source": "",
+      "target": "Hindi",
+      "input": "Patna Kumari",
+      "output": "पटना कुमारी",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:47:52",
+      "mode": "convert",
+      "source": "",
+      "target": "Hindi",
+      "input": "Kalpana Kalpana",
+      "output": "कल्पना कल्पना",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:48:03",
+      "mode": "convert",
+      "source": "",
+      "target": "Hindi",
+      "input": "Mere roommate ke bare mein",
+      "output": "मेरे रूममेट के बारे में",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:48:11",
+      "mode": "convert",
+      "source": "",
+      "target": "Bhojpuri",
+      "input": "Mere roommate ke bare mein",
+      "output": "मेरे रूममेट के बारे में",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:48:17",
+      "mode": "convert",
+      "source": "",
+      "target": "Magahi",
+      "input": "Mere roommate ke bare mein",
+      "output": "मेरे रूममेट के बारे में",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:48:23",
+      "mode": "convert",
+      "source": "",
+      "target": "Maithili",
+      "input": "Mere roommate ke bare mein",
+      "output": "मेरे रूममेट के बारे में",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:48:29",
+      "mode": "convert",
+      "source": "",
+      "target": "Bengali",
+      "input": "Mere roommate ke bare mein",
+      "output": "মেরে রুম্মাতে কে বরে মেইন",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T13:04:41",
+      "mode": "convert",
+      "source": "",
+      "target": "Hindi",
+      "input": "Malti",
+      "output": "मल्टी",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T13:06:27",
+      "mode": "convert",
+      "source": "",
+      "target": "Gujarati",
+      "input": "Malti",
+      "output": "મળતી",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T13:07:01",
+      "mode": "convert",
+      "source": "",
+      "target": "Telugu",
+      "input": "Malti",
+      "output": "మల్టి",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T13:07:21",
+      "mode": "convert",
+      "source": "",
+      "target": "Tamil",
+      "input": "Malti",
+      "output": "மல்டி",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:13:52",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "What is your name?",
+      "output": "आपका नाम क्या है",
+      "method": "offline-words"
+    },
+    {
+      "time": "2026-11-19T15:14:17",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "What is your name?",
+      "output": "आपका नाम क्या है?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:15:28",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Angika",
+      "input": "आपका नाम क्या है?",
+      "output": "आपका नाम क्या है?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:15:42",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Angika",
+      "input": "आपका नाम क्या है?",
+      "output": "तोरऽ नाम की छौ ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:15:57",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Bhojpuri",
+      "input": "आपका नाम क्या है?",
+      "output": "बिटिया, तोहर नाव कि बा ?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:16:58",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "Come here.",
+      "output": "Look at this. ... take a look.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:17:25",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Come here.",
+      "output": "Look at this. ... take a look.",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:18:05",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Come here.",
+      "output": "हिन्नें आबऽ |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:18:17",
+      "mode": "translate",
+      "source": "English",
+      "target": "Marathi",
+      "input": "Come here.",
+      "output": "इथे या.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:20:32",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "What are you doing?",
+      "output": "मेरा नाम आकांक्षा है",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:21:12",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "What are you doing?",
+      "output": "की करी रहलऽ छहौ ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:21:32",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "That man is going.",
+      "output": "वह आदमी जा रहा है।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:22:11",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "That man is going.",
+      "output": "वू (आदमी) जाय रहलऽ छै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:22:30",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "How are you?",
+      "output": "tum kithar he",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:23:54",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "How are you?",
+      "output": "तोंय केन्हऽ छौ  ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:24:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "How are you?",
+      "output": "तोंय केन्हऽ छौ  ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:24:25",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I'm fine.",
+      "output": "मैं ठीक हूँ।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:24:49",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I'm fine.",
+      "output": "हम्मैं ठीक छियै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:25:10",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I don't know.",
+      "output": "मुझे नहीं पता।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:25:52",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I don't know.",
+      "output": "हम्मैं ने जानै छौं |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:26:10",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He is my son.",
+      "output": "वह मेरा बेटा है।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:26:29",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He is my son.",
+      "output": "वू हमरऽ बेटा छेकै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:26:49",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "She is my daughter.",
+      "output": "वह मेरी पुत्री है।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:27:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "She is my daughter.",
+      "output": "वू हमरऽ बेटी छेकै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:27:25",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "What should i do?",
+      "output": "मुझे क्या करना चाहिए?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:27:46",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "What should i do?",
+      "output": "हम्मैं की करंऽ ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:28:02",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "What did they do?",
+      "output": "उन्होंने की किया?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:28:13",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "What did they do?",
+      "output": "वू की करै छै?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:28:40",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Did you all eat?",
+      "output": "की आप सभी ने खाना खा लिया?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:28:58",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Did you all eat?",
+      "output": "तोंय सभ खेल्हौ ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:30:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Did you all eat?",
+      "output": "तोंय सभ खेल्हौ ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:30:30",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He is eating a Guava.",
+      "output": "वह अमरूद खा रहा है।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:31:31",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He is eating a Guava.",
+      "output": "वू एगो  अमरूद खाय रहलऽ छै|",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:32:13",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Where were you, I was waiting for you?",
+      "output": "तुम कहाँ थे, मैं तुम्हारा इंतज़ार कर रही थी?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:33:44",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Where were you, I was waiting for you?",
+      "output": "कहाँ छौ तूँह तोहर वेट कर रहल छौ ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:33:50",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Where were you, I was waiting for you?",
+      "output": "कहाँ छौ तूँह तोहर वेट कर रहल छौ ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:34:51",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I saw the film last week.",
+      "output": "मैंने पिछले हफ्ते फिल्म देखी थी",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:35:39",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I saw the film last week.",
+      "output": "हम्मैं पिछला हफ्ता सनीमा देखलियै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:35:59",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "They went to the mosque.",
+      "output": "वे मस्जिद गए।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:36:14",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "They went to the mosque.",
+      "output": "वू लोग सब मसजिद गेलऽ छै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:37:18",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "She slept the whole night.",
+      "output": "वह पूरी रात सोई छौ।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:38:15",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "She slept the whole night.",
+      "output": "वू भर रात सूतल रहलै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:39:37",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I go.",
+      "output": "mai maam jata hun",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:40:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I go.",
+      "output": "हम्मैं जाय छियै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:40:39",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I  will go.",
+      "output": "हम्मैं जाय छियै.",
+      "method": "offline-words"
+    },
+    {
+      "time": "2026-11-19T15:40:53",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I  will go.",
+      "output": "हम्मैं जाय छियै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:41:53",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He will go.",
+      "output": "तोहर जाउगा",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:42:06",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He will go.",
+      "output": "वू जेतै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:43:02",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He will eat .",
+      "output": "वू खेतै |",
+      "method": "offline-words"
+    },
+    {
+      "time": "2026-11-19T15:43:34",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He has eaten.",
+      "output": "उसने खाना खाया है",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:43:56",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "He has eaten.",
+      "output": "उसने खाना खाया है",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:44:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "He has eaten.",
+      "output": "उसने खाना खाया है |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:44:27",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "He has eaten.",
+      "output": "वू खाय लेलकै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:44:54",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why did you tell him to go?",
+      "output": "तुमने उसे जाने के लिए क्यों कहा?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:45:15",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why did you tell him to go?",
+      "output": "तोंय ओकरा जाय लेली कथी लं कहलें ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:45:50",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why is it crowded here?",
+      "output": "यहाँ इतनी भीड़ क्यों |?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:46:08",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why is it crowded here?",
+      "output": "Why is it crowded here?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:46:36",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why is it crowded here?",
+      "output": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:47:15",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why it's  so crowded here?",
+      "output": "Why is it crowded |?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:47:25",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why it's  so crowded here?",
+      "output": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:47:44",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why here is too much crowd?",
+      "output": "Why is it crowded |?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:47:55",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Why here is too much crowd?",
+      "output": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:48:31",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "I have to leave for Bhagalpur early tomorrow morning.",
+      "output": "हम्मैं कल सुबह जल्दी ही भागलपुर के लिए निकलना |.",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T15:48:41",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "I have to leave for Bhagalpur early tomorrow morning.",
+      "output": "मुझे कल सुबह जल्दी ही भागलपुर के लिए निकलना है.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:48:48",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "I have to leave for Bhagalpur early tomorrow morning.",
+      "output": "मुझे कल सुबह जल्दी ही भागलपुर के लिए निकलना है |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:49:31",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "I have to leave for Bhagalpur early tomorrow morning.",
+      "output": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:50:09",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "output": "हमारा कल भोरे भगत लेली निकले चाई|",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:50:25",
+      "mode": "translate",
+      "source": "Angika",
+      "target": "Hindi",
+      "input": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "output": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:50:50",
+      "mode": "translate",
+      "source": "Angika",
+      "target": "English",
+      "input": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "output": "We have to leave for Bhagalpur early morning tomorrow.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:52:15",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "We have to leave for Bhagalpur early morning tomorrow.",
+      "output": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "method": "offline-words"
+    },
+    {
+      "time": "2026-11-19T15:54:12",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "We have to leave for Bhagalpur early morning tomorrow.",
+      "output": "कल सुबह-सुबह हमें भागलपुर के लिए निकलना है.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:55:47",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "We have to leave for Bhagalpur early morning tomorrow.",
+      "output": "कल सुबह-सुबह हमें भागलपुर के लिए निकलना है.",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T15:56:32",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "We have to leave for Bhagalpur early morning tomorrow.",
+      "output": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "method": "offline-words"
+    },
+    {
+      "time": "2026-11-19T15:56:49",
+      "mode": "translate",
+      "source": "English",
+      "target": "English",
+      "input": "We have to leave for Bhagalpur early morning tomorrow.",
+      "output": "We have to leave for Bhagalpur early morning tomorrow.",
+      "method": "offline-same"
+    },
+    {
+      "time": "2026-11-19T15:57:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Marathi",
+      "input": "We have to leave for Bhagalpur early morning tomorrow.",
+      "output": "उद्या सकाळी भागलपूरला निघायचे आहे.",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:59:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Marathi",
+      "input": "Which is the best Hindi newspaper?",
+      "output": "सर्वोत्कृष्ट हिंदी वृत्तपत्र कोणते?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T15:59:32",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Which is the best Hindi newspaper?",
+      "output": "सबसे अच्छा हिंदी अखबार कौन सा |?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T16:01:01",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Which is the best Hindi newspaper?",
+      "output": "सभसँ बढ़िया हिंदी अखबार कोन छेकै ?",
+      "method": "offline-words"
+    },
+    {
+      "time": "2026-11-19T16:01:53",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "सभसँ बढ़िया हिंदी अखबार कोन छेकै ?",
+      "output": "सबसँ महान हिन्दी अखबार कोन चेकाई?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T16:02:16",
+      "mode": "translate",
+      "source": "Angika",
+      "target": "Hindi",
+      "input": "सभसँ बढ़िया हिंदी अखबार कोन छेकै ?",
+      "output": "सभसँ बढ़िया हिंदी अखबार कोन छेकै ?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T16:03:11",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Where should I go?",
+      "output": "मेँ कहां जाऊं?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T16:03:40",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Where should I go?",
+      "output": "हम्मैं कन्नें जाँव ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T16:03:50",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Where should I go?",
+      "output": "हम्मैं कन्नें जाँव ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T16:04:29",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "Where should I go?",
+      "output": "मेँ कहां जाऊं?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T16:04:36",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Angika",
+      "input": "मेँ कहां जाऊं?",
+      "output": "मेँ कहां जाऊं?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T16:04:56",
+      "mode": "translate",
+      "source": "Hindi",
+      "target": "Angika",
+      "input": "मेँ कहां जाऊं?",
+      "output": "हम्मैं कन्नें जाँव ?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T16:05:33",
+      "mode": "convert",
+      "source": "",
+      "target": "Angika",
+      "input": "मेँ कहां जाऊं?",
+      "output": "मेँ कहां जाऊं?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T16:06:10",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "This is a book.",
+      "output": "यह एक किताब |.",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T16:06:33",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "This is a book.",
+      "output": "ई एगो किताब छेकै |",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T16:08:05",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "This",
+      "output": "यह",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T16:08:50",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Yes! Offcourse.",
+      "output": "हाँ! बिल्कुल।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T16:09:12",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Yes! Offcourse.",
+      "output": "हाँ हो|",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-11-19T16:09:58",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Yes! Offcourse ,Whynot.",
+      "output": "हाँ! ऑफकोर्स, crowded नहीं।",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-19T16:10:06",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "Yes! Offcourse ,Whynot.",
+      "output": "हाँ! ऑफकोर्स, क्यों नहीं।",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T16:11:58",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "Which village do you hail from?",
+      "output": "आप किस गांव से हैं?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-20T12:00:05",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "WhatsApp",
+      "output": "WhatsApp",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-20T12:00:34",
+      "mode": "translate",
+      "source": "English",
+      "target": "Bhojpuri",
+      "input": "WhatsApp",
+      "output": "व्हाट्सएप के बा",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-20T12:01:10",
+      "mode": "translate",
+      "source": "Auto Detect",
+      "target": "English",
+      "input": "khana kha lo",
+      "output": "khana kha lo",
+      "method": "offline-same"
+    },
+    {
+      "time": "2026-11-29T18:46:31",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "HOW ARE YOUU?",
+      "output": "आप कैसे हैं?",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-11-29T18:46:49",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "HOW ARE YOUU?",
+      "output": "आप कैसे हैं?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-29T18:48:38",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "HOW ARE YOUU?",
+      "output": "अहाँ केहन छी?",
+      "method": "user-correction"
+    },
+    {
+      "time": "2026-12-08T12:07:21",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "kaise ho",
+      "output": "केहन हो",
+      "method": "hindi-fallback"
+    },
+    {
+      "time": "2026-12-08T12:07:35",
+      "mode": "translate",
+      "source": "English",
+      "target": "Bhojpuri",
+      "input": "kaise ho",
+      "output": "कईसे हो",
+      "method": "online"
+    },
+    {
+      "time": "2026-12-08T12:07:44",
+      "mode": "translate",
+      "source": "English",
+      "target": "Maithili",
+      "input": "kaise ho",
+      "output": "कैसे हो",
+      "method": "online"
+    },
+    {
+      "time": "2026-12-08T12:07:52",
+      "mode": "translate",
+      "source": "English",
+      "target": "Marathi",
+      "input": "kaise ho",
+      "output": "kaise ho",
+      "method": "online"
+    },
+    {
+      "time": "2026-12-08T12:08:16",
+      "mode": "translate",
+      "source": "Hinglish (Hindi in English letters)",
+      "target": "Marathi",
+      "input": "kaise ho",
+      "output": "कसे आहात",
+      "method": "online"
+    }
+  ],
+  "memory": {
+    "translate\tEnglish\tBhojpuri\thello": {
+      "output": "प्रणाम",
+      "method": "user-correction"
+    },
+    "translate\tHindi\tEnglish\tतरकारी": {
+      "output": "Vegetables",
+      "method": "online"
+    },
+    "translate\tHindi\tBhojpuri\tतरकारी": {
+      "output": "तरकारी / सब्‍जी",
+      "method": "online"
+    },
+    "translate\tHindi\tMaithili\tतरकारी": {
+      "output": "तरकारी/तीमन",
+      "method": "user-correction"
+    },
+    "translate\tHindi\tMagahi\tतरकारी": {
+      "output": "तरकारी",
+      "method": "hindi-fallback"
+    },
+    "translate\tHindi\tMarathi\tतरकारी": {
+      "output": "भाजी",
+      "method": "user-correction"
+    },
+    "translate\tHindi\tGujarati\tमेरी पड़ोसन ग्वालियर से है उसके बारे में बताओ": {
+      "output": "મારી પડોસણ ગ્વાલિયરની છે, તેના વિશે જણાવો.",
+      "method": "online"
+    },
+    "translate\tHindi\tBengali\tमेरी पड़ोसन ग्वालियर से है उसके बारे में बताओ": {
+      "output": "আমার প্রতিবেশী গ্বালিয়রের, তার সম্পর্কে বলুন।",
+      "method": "online"
+    },
+    "translate\tHindi\tBengali\tइतना गुस्सा क्यों करते हो चुटिया हो क्या": {
+      "output": "তুমি এত রেগে গেছ কেন, বোকা?",
+      "method": "online"
+    },
+    "translate\tHindi\tBengali\t14 कुत्ते के पिल्ले": {
+      "output": "14টি কুকুরের বাচ্চা",
+      "method": "online"
+    },
+    "translate\tHindi\tBengali\tदीदी बहुत अच्छी": {
+      "output": "দিদি খুব ভালো।",
+      "method": "online"
+    },
+    "translate\tHindi\tBengali\tदीदी को आ गया": {
+      "output": "দিদি এসে গেছেন।",
+      "method": "online"
+    },
+    "translate\tHindi\tBengali\tपीरियड्स आया है": {
+      "output": "মাসিক হয়েছে",
+      "method": "online"
+    },
+    "convert\t\tBhojpuri\tMere roommate ke bare mein": {
+      "output": "मेरे रूममेट के बारे में",
+      "method": "online"
+    },
+    "convert\t\tMagahi\tMere roommate ke bare mein": {
+      "output": "मेरे रूममेट के बारे में",
+      "method": "online"
+    },
+    "convert\t\tMaithili\tMere roommate ke bare mein": {
+      "output": "मेरे रूममेट के बारे में",
+      "method": "online"
+    },
+    "convert\t\tBengali\tMere roommate ke bare mein": {
+      "output": "মেরে রুম্মাতে কে বরে মেইন",
+      "method": "online"
+    },
+    "convert\t\tGujarati\tMalti": {
+      "output": "મળતી",
+      "method": "online"
+    },
+    "convert\t\tTelugu\tMalti": {
+      "output": "మల్టి",
+      "method": "online"
+    },
+    "convert\t\tTamil\tMalti": {
+      "output": "மல்டி",
+      "method": "online"
+    },
+    "translate\tEnglish\tHindi\tWhat is your name?": {
+      "output": "आपका नाम क्या है?",
+      "method": "user-correction"
+    },
+    "translate\tHindi\tAngika\tआपका नाम क्या है?": {
+      "output": "तोरऽ नाम की छौ ?",
+      "method": "user-correction"
+    },
+    "translate\tHindi\tBhojpuri\tआपका नाम क्या है?": {
+      "output": "बिटिया, तोहर नाव कि बा ?",
+      "method": "online"
+    },
+    "translate\tEnglish\tAngika\tCome here.": {
+      "output": "हिन्नें आबऽ |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhat are you doing?": {
+      "output": "की करी रहलऽ छहौ ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tThat man is going.": {
+      "output": "वू (आदमी) जाय रहलऽ छै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tHow are you?": {
+      "output": "तोंय केन्हऽ छौ  ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tI'm fine.": {
+      "output": "हम्मैं ठीक छियै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tI don't know.": {
+      "output": "हम्मैं ने जानै छौं |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tHe is my son.": {
+      "output": "वू हमरऽ बेटा छेकै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tShe is my daughter.": {
+      "output": "वू हमरऽ बेटी छेकै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhat should i do?": {
+      "output": "हम्मैं की करंऽ ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhat did they do?": {
+      "output": "वू की करै छै?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tDid you all eat?": {
+      "output": "तोंय सभ खेल्हौ ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tHe is eating a Guava.": {
+      "output": "वू एगो  अमरूद खाय रहलऽ छै|",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhere were you, I was waiting for you?": {
+      "output": "कहाँ छौ तूँह तोहर वेट कर रहल छौ ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tI saw the film last week.": {
+      "output": "हम्मैं पिछला हफ्ता सनीमा देखलियै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tThey went to the mosque.": {
+      "output": "वू लोग सब मसजिद गेलऽ छै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tShe slept the whole night.": {
+      "output": "वू भर रात सूतल रहलै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tI go.": {
+      "output": "हम्मैं जाय छियै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tI  will go.": {
+      "output": "हम्मैं जाय छियै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tHe will go.": {
+      "output": "वू जेतै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tHe has eaten.": {
+      "output": "वू खाय लेलकै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tHindi\tHe has eaten.": {
+      "output": "उसने खाना खाया है |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhy did you tell him to go?": {
+      "output": "तोंय ओकरा जाय लेली कथी लं कहलें ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhy is it crowded here?": {
+      "output": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhy it's  so crowded here?": {
+      "output": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tWhy here is too much crowd?": {
+      "output": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tHindi\tI have to leave for Bhagalpur early tomorrow morning.": {
+      "output": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "method": "user-correction"
+    },
+    "translate\tAngika\tEnglish\tहमरा कल भोरे भागलपुर लेली निकलना छै|": {
+      "output": "We have to leave for Bhagalpur early morning tomorrow.",
+      "method": "online"
+    },
+    "translate\tEnglish\tHindi\tWe have to leave for Bhagalpur early morning tomorrow.": {
+      "output": "कल सुबह-सुबह हमें भागलपुर के लिए निकलना है.",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tEnglish\tWe have to leave for Bhagalpur early morning tomorrow.": {
+      "output": "We have to leave for Bhagalpur early morning tomorrow.",
+      "method": "offline-same"
+    },
+    "translate\tEnglish\tAngika\tWhere should I go?": {
+      "output": "हम्मैं कन्नें जाँव ?",
+      "method": "user-correction"
+    },
+    "translate\tHindi\tAngika\tमेँ कहां जाऊं?": {
+      "output": "हम्मैं कन्नें जाँव ?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tThis is a book.": {
+      "output": "ई एगो किताब छेकै |",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tAngika\tYes! Offcourse.": {
+      "output": "हाँ हो|",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tHindi\tWhatsApp": {
+      "output": "WhatsApp",
+      "method": "online"
+    },
+    "translate\tEnglish\tBhojpuri\tWhatsApp": {
+      "output": "व्हाट्सएप के बा",
+      "method": "online"
+    },
+    "translate\tAuto Detect\tEnglish\tkhana kha lo": {
+      "output": "khana kha lo",
+      "method": "offline-same"
+    },
+    "translate\tEnglish\tAngika\tHOW ARE YOUU?": {
+      "output": "अहाँ केहन छी?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tHindi\tHOW ARE YOUU?": {
+      "output": "आप कैसे हैं?",
+      "method": "online"
+    },
+    "translate\tEnglish\tAngika\tkaise ho": {
+      "output": "केहन हो",
+      "method": "hindi-fallback"
+    },
+    "translate\tEnglish\tBhojpuri\tkaise ho": {
+      "output": "कईसे हो",
+      "method": "online"
+    },
+    "translate\tEnglish\tMaithili\tkaise ho": {
+      "output": "कैसे हो",
+      "method": "online"
+    },
+    "translate\tEnglish\tMarathi\tkaise ho": {
+      "output": "kaise ho",
+      "method": "online"
+    },
+    "translate\tHinglish (Hindi in English letters)\tMarathi\tkaise ho": {
+      "output": "कसे आहात",
+      "method": "online"
+    }
+  },
+  "dictionary": {
+    "Maithili": {
+      "तरकारी": "तरकारी/तीमन"
+    },
+    "Marathi": {
+      "भाज्या": "भाजी"
+    },
+    "Angika": {
+      "मुझे": "हम्मैं",
+      "क्या": "की",
+      "करना": "करंऽ",
+      "तुम": "कहाँ",
+      "कहाँ": "छौ",
+      "थे": "तूँह",
+      "मैं": "तोहर",
+      "तुम्हारा": "वेट",
+      "इंतज़ार": "कर",
+      "कर": "रहल",
+      "रही": "छौ",
+      "मैंने": "हम्मैं",
+      "पिछले": "पिछला",
+      "हफ्ते": "हफ्ता",
+      "फिल्म": "सनीमा",
+      "देखी": "देखलियै",
+      "थी": "|",
+      "mai": "हम्मैं",
+      "maam": "जाय",
+      "jata": "छियै",
+      "hun": "|",
+      "उसने": "वू",
+      "खाना": "खाय",
+      "खाया": "लेलकै",
+      "है": "|",
+      "यहाँ": "Why",
+      "इतनी": "is",
+      "भीड़": "it",
+      "क्यों": "crowded",
+      "|": "here",
+      "Which is the best Hindi newspaper": "सभसँ बढ़िया हिंदी अखबार कोन छेकै ?",
+      "बिल्कुल": "हो|",
+      "Yes!Offcourse,Whynot": "हाँ हो, केन्हैं ने |",
+      "आप": "अहाँ",
+      "कैसे": "केहन",
+      "हैं": "छी"
+    }
+  },
+  "offline_words": {
+    "Hindi": {
+      "hello": "नमस्ते",
+      "hi": "नमस्ते",
+      "goodbye": "अलविदा",
+      "thank you": "धन्यवाद",
+      "thanks": "धन्यवाद",
+      "please": "कृपया",
+      "yes": "हाँ",
+      "no": "नहीं",
+      "sorry": "माफ़ कीजिए",
+      "good morning": "सुप्रभात",
+      "good night": "शुभ रात्रि",
+      "how are you": "आप कैसे हैं",
+      "what is your name": "आपका नाम क्या है",
+      "my name is": "मेरा नाम है",
+      "i": "मैं",
+      "you": "आप",
+      "we": "हम",
+      "he": "वह",
+      "she": "वह",
+      "they": "वे",
+      "is": "है",
+      "are": "हैं",
+      "am": "हूँ",
+      "the": "",
+      "a": "एक",
+      "and": "और",
+      "or": "या",
+      "water": "पानी",
+      "food": "खाना",
+      "house": "घर",
+      "home": "घर",
+      "school": "स्कूल",
+      "book": "किताब",
+      "friend": "दोस्त",
+      "mother": "माँ",
+      "father": "पिता",
+      "brother": "भाई",
+      "sister": "बहन",
+      "man": "आदमी",
+      "woman": "औरत",
+      "child": "बच्चा",
+      "love": "प्यार",
+      "good": "अच्छा",
+      "bad": "बुरा",
+      "big": "बड़ा",
+      "small": "छोटा",
+      "today": "आज",
+      "tomorrow": "कल",
+      "yesterday": "कल",
+      "day": "दिन",
+      "night": "रात",
+      "sun": "सूरज",
+      "moon": "चाँद",
+      "name": "नाम",
+      "go": "जाओ",
+      "come": "आओ",
+      "eat": "खाओ",
+      "drink": "पीओ",
+      "help": "मदद",
+      "where": "कहाँ",
+      "what": "क्या",
+      "when": "कब",
+      "why": "क्यों",
+      "how": "कैसे",
+      "who": "कौन",
+      "one": "एक",
+      "two": "दो",
+      "three": "तीन",
+      "four": "चार",
+      "five": "पाँच",
+      "india": "भारत",
+      "welcome": "स्वागत है",
+      "morning": "सुबह",
+      "we have to leave for bhagalpur tomorrow early morning": "कल सुबह-सुबह हमें भागलपुर के लिए निकलना है |",
+      "i have to leave bhagalpur tomorrow early morning": "कल सुबह-सुबह हमें भागलपुर के लिए निकलना है.",
+      "yes!offcourse ,whynot": "हाँ! ऑफकोर्स, क्यों नहीं।"
+    },
+    "Angika": {
+      "i saw the film last week": "हम्मैं पिछला हफ्ता सनीमा देखलियै |",
+      "they went to the mosque": "वू लोग सब मसजिद गेलऽ छै|",
+      "did you all eat": "तोंय सभ खेल्हौ ?",
+      "i go": "हम्मैं जाय छियै.",
+      "i will go": "हम्मैं जाय छियै.",
+      "he will eat": "वू खेतै |",
+      "why did you tel him to go": "तोंय ओकरा जाय लेली कथी लं कहलें ?",
+      "why is it crowded here": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "why here is too crowd": "ऐजां एत्तें भीड़ केन्हैं छै ?",
+      "we have to leave for bhagalpur early morning tomorrow": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "i have to leave bhagalpur for tomorrow": "हमरा कल भोरे भागलपुर लेली निकलना छै|",
+      "which is the best hindi newspaper": "सभसँ बढ़िया हिंदी अखबार कोन छेकै ?",
+      "where should i go": "हम्मैं कन्नें जाँव ?",
+      "मेँ कहां जाऊं": "हम्मैं कन्नें जाँव ?",
+      "this is a book": "ई एगो किताब छेकै|",
+      "It is a book": "ई एगो किताब छेकै |",
+      "will you give me your pen": "तोंय हमरा अपनऽ पेन देभौ ?",
+      "yes! offcourse": "हाँ हो|",
+      "which village do you hail from": "तोंय कोन गामऽ सँ ताल्लुक रखै छहौ ?",
+      "which vilage do you hail from": "तोंय कोन गामऽ सँ ताल्लुक रखै छहौ ?",
+      "I saw that movie last night": "हम्मैं पिछला हफ्ता सनीमा देखलियै |",
+      "how are you": "अहाँ केहन छी?"
+    },
+    "Marathi": {
+      "we have to leave for bhagalpur tomorrow early morning": "उद्या सकाळी भागलपूरला निघायचे आहे.",
+      "which is the best hindi newspaper": "सर्वोत्कृष्ट हिंदी वृत्तपत्र कोणते?"
+    }
+  },
+  "settings": {
+    "allow_internet": true,
+    "auto_speak": true,
+    "admin": {
+      "salt": "03117181d0e7fc9551f69f179d92b229",
+      "rounds": 200000,
+      "hash": "9e2a11fbdc5600b2903d2a706b2b4007ba84bdd791c4835b83b8ee5d347edaa7"
+    }
+  }
+}

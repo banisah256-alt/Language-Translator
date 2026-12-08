@@ -1,0 +1,175 @@
+{
+  "version": 3,
+  "history": [
+    {
+      "time": "2026-11-19T12:20:02",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "pen",
+      "output": "कलम",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:20:45",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "kya kar rahi hai",
+      "output": "क्या कर रही है?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:20:58",
+      "mode": "translate",
+      "source": "English",
+      "target": "Hindi",
+      "input": "kya ho raha hai",
+      "output": "क्या हो रहा है?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:21:28",
+      "mode": "translate",
+      "source": "English",
+      "target": "Bhojpuri",
+      "input": "kya ho raha hai",
+      "output": "क्या हो रहल बा?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:21:35",
+      "mode": "translate",
+      "source": "English",
+      "target": "Maithili",
+      "input": "kya ho raha hai",
+      "output": "का हो रहल हई?",
+      "method": "online"
+    },
+    {
+      "time": "2026-11-19T12:21:41",
+      "mode": "translate",
+      "source": "English",
+      "target": "Angika",
+      "input": "kya ho raha hai",
+      "output": "की हो रहल छै?",
+      "method": "hindi-fallback"
+    },
+  
+    {
+      "time": "2026-11-19T12:24:23",
+      "mode": "translate",
+      "source": "English",
+      "target": "Bhojpuri",
+      "input": "kya ho raha hai",
+      "output": "क्या हो रहल बा?",
+      "method": "user-correction"
+    }
+  ],
+  "memory": {
+    "translate\tEnglish\tHindi\tpen": {
+      "output": "कलम",
+      "method": "online"
+    },
+    "translate\tEnglish\tHindi\tkya kar rahi hai": {
+      "output": "क्या कर रही है?",
+      "method": "online"
+    },
+    
+    "translate\tEnglish\tBhojpuri\tkya ho raha hai": {
+      "output": "क्या हो रहल बा?",
+      "method": "user-correction"
+    },
+    "translate\tEnglish\tMaithili\tkya ho raha hai": {
+      "output": "क्या हो रहा है",
+      "method": "online"
+    },
+   
+  },
+  "dictionary": {
+    "Angika": {
+      "kya h0 rha hai ?": "की हो रहल छै?"
+    }
+  },
+  "offline_words": {
+    "Hindi": {
+      "hello": "नमस्ते",
+      "hi": "नमस्ते",
+      "goodbye": "अलविदा",
+      "thank you": "धन्यवाद",
+      "thanks": "धन्यवाद",
+      "please": "कृपया",
+      "yes": "हाँ",
+      "no": "नहीं",
+      "sorry": "माफ़ कीजिए",
+      "good morning": "सुप्रभात",
+      "good night": "शुभ रात्रि",
+      "how are you": "आप कैसे हैं",
+      "what is your name": "आपका नाम क्या है",
+      "my name is": "मेरा नाम है",
+      "i": "मैं",
+      "you": "आप",
+      "we": "हम",
+      "he": "वह",
+      "she": "वह",
+      "they": "वे",
+      "is": "है",
+      "are": "हैं",
+      "am": "हूँ",
+      "the": "",
+      "a": "एक",
+      "and": "और",
+      "or": "या",
+      "water": "पानी",
+      "food": "खाना",
+      "house": "घर",
+      "home": "घर",
+      "school": "स्कूल",
+      "book": "किताब",
+      "friend": "दोस्त",
+      "mother": "माँ",
+      "father": "पिता",
+      "brother": "भाई",
+      "sister": "बहन",
+      "man": "आदमी",
+      "woman": "औरत",
+      "child": "बच्चा",
+      "love": "प्यार",
+      "good": "अच्छा",
+      "bad": "बुरा",
+      "big": "बड़ा",
+      "small": "छोटा",
+      "today": "आज",
+      "tomorrow": "कल",
+      "yesterday": "कल",
+      "day": "दिन",
+      "night": "रात",
+      "sun": "सूरज",
+      "moon": "चाँद",
+      "name": "नाम",
+      "go": "जाओ",
+      "come": "आओ",
+      "eat": "खाओ",
+      "drink": "पीओ",
+      "help": "मदद",
+      "where": "कहाँ",
+      "what": "क्या",
+      "when": "कब",
+      "why": "क्यों",
+      "how": "कैसे",
+      "who": "कौन",
+      "one": "एक",
+      "two": "दो",
+      "three": "तीन",
+      "four": "चार",
+      "five": "पाँच",
+      "india": "भारत",
+      "welcome": "स्वागत है",
+      "morning": "सुबह"
+    }
+  },
+  "settings": {
+    "allow_internet": false,
+    "auto_speak": true
+  }
+}
